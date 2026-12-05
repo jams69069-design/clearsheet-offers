@@ -12,7 +12,7 @@ ClearSheet is validating three small, fixed-scope starter services:
 
 Download the reviewed synthetic workbooks: [invoice / bills](https://me-fake-you.github.io/clearsheet-offers/downloads/clearsheet-invoice-demo-synthetic.xlsx) · [purchase orders / quotes](https://me-fake-you.github.io/clearsheet-offers/downloads/clearsheet-po-quote-demo-synthetic.xlsx) · [international freight / logistics](https://me-fake-you.github.io/clearsheet-offers/downloads/clearsheet-freight-demo-synthetic.xlsx) · [last-mile dispatch / POD](https://me-fake-you.github.io/clearsheet-offers/downloads/clearsheet-last-mile-dispatch-pod-demo-synthetic.xlsx).
 
-Starter prices are experiments: **$10 / $20 / $30** and **¥29 / ¥49 / ¥99**. Exact scope and price are confirmed before payment.
+Starter prices are experiments: **$10 / $20 / $30** and **¥29 / ¥49 / ¥99**. Exact scope and price are confirmed before payment. Direct fixed-scope offers are prioritized for verified cashflow.
 
 ## Privacy boundary
 
